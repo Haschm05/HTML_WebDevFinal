@@ -1,0 +1,79 @@
+<!--
+Description: Semester Final Project Contact page
+Author: Hayden Schmidt
+Class: WebDev_165
+Assignment: Final Project Milestone 4
+Date updated: 12/10/2026
+--> 
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>	
+		<title>Final Project</title>
+		<meta charset="utf-8">
+		<meta name = "viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="final_myStyles.css">
+	</head>
+	<body>
+	<div id="wrapper">
+			<header>Hayden's Portfolio Final</header>
+	
+			<nav>
+				<!--add input and label elements - create a place for the hamburger and check symbols-->
+				<input type="checkbox" id="checkbox-toggle">
+				<label for="checkbox-toggle" class="menu-btn"></label><!--The for attribute on an HTML <label> element connects the label to a specific form control - <input>-->
+				<ul class="menu">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="index_pc.HTML">PC</a></li>
+					<li><a href="index_games.HTML">Games</a></li>
+					<li><a href="index_contact.HTML">Contact</a>
+						<ul class="submenu">
+							<li><a href="https://github.com/Haschm05/HTML_WebDevFinal">GitHub</a></li>
+							<li><a href="https://www.geeksforgeeks.org/">GeeksForGeeks</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>			
+			
+			<main>
+					
+				<section>
+					<h1>Send us an Email</h1>
+					<form>
+						<label for="name">Name:</label>
+						<input type="text" id="name" name="name" placeholder="your name">
+						
+						<label for="subject">Subject:</label>
+						<input type="text" id="subject" name="subject" placeholder="subject">
+
+						<label for="message">Message:</label>
+						<textarea id="message" name="message" placeholder="your message"></textarea>
+					</form>
+				</section>
+						
+				<aside>
+					<h1>Something </h1>
+					<p>A nice note or a place to reformat the page in the future. Have a nice day!</p>
+				</aside>
+		</main>		
+		<div>
+			<h2><a href="https://github.com/Haschm05/HTML_WebDevFinal">GitHub</a></h2>
+				<p>This is my GITHUB page specifically for this assignment. I may change 
+				it in the future to link to my Github Repository Portfolio, but I thought 
+				for this assignment it would be fun to add a little redundancy. Please 
+				feel free to explore the rest of my profile, I have multiple projects
+				and a variety of skillsets for your viewing.</p>
+		</div>
+		<div>
+			<h2><a href="https://www.geeksforgeeks.org/">GeeksForGeeks</a></h2>
+				<p>GeeksForGeeks is a community developed support site for coding.
+				This website has many valuable resources, examples, and tutorials 
+				regarding mutliple different programming languages including but 
+				not limited to HTML and CSS. I have linked GeeksForGeeks here because
+				of the support this website has provided me throughout this Class
+				and during this assignment.</p>
+		</div>
+		<footer>Hayden Schmidt</footer>
+	</div>
+	</body>
+</html>

@@ -1,0 +1,67 @@
+<!--
+Description: Semester Final Project Main page
+Author: Hayden Schmidt
+Class: WebDev_165
+Assignment: Final Project Milestone 4
+Date updated: 12/10/2026
+--> 
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>	
+		<title>Final Project</title>
+		<meta charset="utf-8">
+		<meta name = "viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="final_myStyles.css">
+	</head>
+	<body>
+	<div id="wrapper">
+			<header>Hayden's Portfolio Final</header>
+	
+			<nav>
+				<!--add input and label elements - create a place for the hamburger and check symbols-->
+				<input type="checkbox" id="checkbox-toggle">
+				<label for="checkbox-toggle" class="menu-btn"></label><!--The for attribute on an HTML <label> element connects the label to a specific form control - <input>-->
+				<ul class="menu">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="index_pc.HTML">PC</a></li>
+					<li><a href="index_games.HTML">Games</a></li>
+					<li><a href="index_contact.HTML">Contact</a>
+						<ul class="submenu">
+							<li><a href="https://github.com/Haschm05/HTML_WebDevFinal">GitHub</a></li>
+							<li><a href="https://www.geeksforgeeks.org/">GeeksForGeeks</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>			
+			
+			<main>
+					
+				<section>
+					<h1>About me</h1>
+					<p>My name is Hayden Schmidt. I am a Junior at Wayne State College majoring in Computer 
+					Information Systems with focuses in Programming and Cybersecurity. I am also a part of the
+					Career scholars program and currently work as a Residential Assistance for the colleges 
+					office of Res Life. I am the president of the Green Gardens Club and maintain regular 
+					attendance to the Association of Comuting Machinery (ACM) club as well. My favorite colors 
+					the cool colors (green, blue, purple) and I am currently interested in reading and nature.</p>
+				</section>
+						
+				<aside>
+					<h2>Me</h2>
+					<img src="images/self.jpg" alt="A picture of me" width="250">
+				</aside>
+		</main>		
+		<div>
+			<h2>Project Description</h2>
+				<p> This is my final project for Into to Web Development (CSC 165), the goal is to display my 
+				ability to write and understand HTML and CSS code. This project will include multiple linked
+				HTML files accessible by the above menu, 3 different page/column styles, and a text entry box. 
+				There will also be 2 external links present in the last page, they should redirect you to my 
+				GITHUB profile and the GeeksForGeeks website. This project could be improved in the future to 
+				actually link to outlook (or another email service) to send an email.</p>
+		</div>
+		<footer>Hayden Schmidt</footer>
+	</div>
+	</body>
+</html>
